@@ -1,0 +1,14 @@
+{
+  "name": "mireye-skills",
+  "description": "Mireye skills for US land, parcel, owner, environmental and building permit data.",
+  "owner": {
+    "name": "Mireye"
+  },
+  "plugins": [
+    {
+      "name": "mireye",
+      "source": "./",
+      "description": "Parcel lookup, property owner lookup, land search, flood and wetlands check, building permit history, site screen and power near a parcel."
+    }
+  ]
+}

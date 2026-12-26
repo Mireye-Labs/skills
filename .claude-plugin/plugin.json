@@ -1,0 +1,29 @@
+{
+  "name": "mireye",
+  "displayName": "Mireye",
+  "version": "0.1.0",
+  "description": "Skills for US land, parcel, property owner, flood zone, wetlands, zoning, substation and building permit data, using the Mireye MCP server.",
+  "author": {
+    "name": "Mireye",
+    "url": "https://www.mireye.com"
+  },
+  "homepage": "https://docs.mireye.ai",
+  "repository": "https://github.com/Mireye-Labs/skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.mireye.com/privacy",
+  "termsOfServiceUrl": "https://www.mireye.com/terms",
+  "documentationUrl": "https://docs.mireye.ai/mcp/installation",
+  "keywords": [
+    "parcel",
+    "property owner",
+    "land",
+    "zoning",
+    "flood zone",
+    "wetlands",
+    "building permits",
+    "substation",
+    "real estate",
+    "gis",
+    "mcp"
+  ]
+}

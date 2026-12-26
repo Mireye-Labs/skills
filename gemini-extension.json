@@ -1,0 +1,10 @@
+{
+  "name": "mireye",
+  "version": "0.1.0",
+  "description": "Skills for US land, parcel, property owner, flood zone, wetlands, zoning, substation and building permit data, using the Mireye MCP server.",
+  "mcpServers": {
+    "mireye-earth": {
+      "httpUrl": "https://api.mireye.com/mcp"
+    }
+  }
+}

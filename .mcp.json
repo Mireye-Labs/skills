@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mireye-earth": {
+      "type": "http",
+      "url": "https://api.mireye.com/mcp"
+    }
+  }
+}
