@@ -19,7 +19,7 @@ Find US parcels that meet a set of requirements.
 - MCP server: `https://api.mireye.com/mcp`. The user signs in with a Mireye account in the browser. The server does not take API keys.
 - Tools are named `mireye_*`. If none are listed, ask the user to connect: https://docs.mireye.com/mcp/installation
 - No MCP: call the HTTP API at `https://api.mireye.com` with the key in the `X-API-Key` header. Read the key from the `MIREYE_API_TOKEN` environment variable. Never print it.
-- Search is charged to the signed-in account, per call and per result past the first 10. Rates: https://www.mireye.com/pricing
+- Search is charged to the signed-in account per page, including an empty page, and per result past the first 10 on a page. Rates: https://www.mireye.com/pricing
 
 ## Steps
 
@@ -35,6 +35,7 @@ Find US parcels that meet a set of requirements.
    - Numbers and dates: those, plus `lt`, `lte`, `gt`, `gte`, `between`.
    - `geometry`: `intersects` or `within`, with a GeoJSON Polygon or MultiPolygon. Positions are longitude, latitude.
    - Send JSON numbers and booleans, not strings. Dates are `YYYY-MM-DD`.
+   - `mireye_list_fields` gives each field's operators.
 4. Hard-filter only on fields that are filled for most parcels: `state2`, `county`, `pvd_gisacre`.
    - A parcel with no value for a filtered field never matches, even with `ne`.
    - For fields that are often empty, such as `zoning` or `fema_flood_zone`, ask for them in `fields` and filter the results yourself.

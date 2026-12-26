@@ -19,7 +19,6 @@ Find who owns one US property, according to county records.
 - MCP server: `https://api.mireye.com/mcp`. The user signs in with a Mireye account in the browser. The server does not take API keys.
 - Tools are named `mireye_*`. If none are listed, ask the user to connect: https://docs.mireye.com/mcp/installation
 - No MCP: call the HTTP API at `https://api.mireye.com` with the key in the `X-API-Key` header. Read the key from the `MIREYE_API_TOKEN` environment variable. Never print it.
-- Enrich and Search are charged to the signed-in account. Rates: https://www.mireye.com/pricing
 
 ## Steps
 
@@ -105,7 +104,7 @@ Follow-up: "What else is held at that mailing address in Texas?" The address bel
 
 - This is the owner of record. It does not name the people behind an LLC or a trust.
 - The field catalogs have no phone number or email fields.
-- `owner` filters in Search are exact. Only `mailadd` supports `match`.
+- `owner` filters in Search are exact. Only `mailadd` supports text `match`.
 - A mailing address can belong to a property manager, a law firm or a registered agent. Many unrelated owners can share one.
 - Each Search covers one state. Run one search per state and combine the results.
 - Parcels cover the 50 US states and DC.

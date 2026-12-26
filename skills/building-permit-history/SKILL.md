@@ -28,7 +28,7 @@ Read building permit records from public permit offices, and say how complete th
 - MCP server: `https://api.mireye.com/mcp`. The user signs in with a Mireye account in the browser. The server does not take API keys.
 - The permit tools are `mireye_permits_search`, `mireye_permits_get`, `mireye_permits_stats` and `mireye_permits_parcels`. If they are not listed, ask the user to connect: https://docs.mireye.com/mcp/installation
 - No MCP: call the HTTP API at `https://api.mireye.com` with the key in the `X-API-Key` header. Read the key from the `MIREYE_API_TOKEN` environment variable. Never print it.
-- Permit calls are charged to the signed-in account. Rates: https://www.mireye.com/pricing
+- Counts are free. Returned permits are charged to the signed-in account. Rates: https://www.mireye.com/pricing
 
 ## Steps
 
@@ -51,7 +51,7 @@ Read building permit records from public permit offices, and say how complete th
    - `mireye_permits_stats`: counts grouped by `month`, `tag`, `category` or `office`.
    - `mireye_permits_parcels`: one row per parcel with permits, in one county.
 
-REST fallback: `POST /v1/permits/search`, `GET /v1/permits`, `POST /v1/permits/stats`, `POST /v1/permits/parcels`. Send the object inside `req` as the body. Send the idempotency key in the `Idempotency-Key` header.
+REST fallback: `POST /v1/permits/search`, `GET /v1/permits`, `POST /v1/permits/stats`, `POST /v1/permits/parcels`. `GET /v1/permits?id=…` takes the permit ids in the query string. The other three take the object inside `req` as the body. Send the idempotency key in the `Idempotency-Key` header.
 
 ## Permit record keys
 

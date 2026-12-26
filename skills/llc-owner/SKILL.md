@@ -24,7 +24,6 @@ Build the property-record side of an LLC ownership trace.
 - MCP server: `https://api.mireye.com/mcp`. The user signs in with a Mireye account in the browser. The server does not take API keys.
 - Tools are named `mireye_*`. If none are listed, ask the user to connect: https://docs.mireye.com/mcp/installation
 - No MCP: call the HTTP API at `https://api.mireye.com` with the key in the `X-API-Key` header. Read the key from the `MIREYE_API_TOKEN` environment variable. Never print it.
-- Enrich and Search are charged to the signed-in account. Rates: https://www.mireye.com/pricing
 
 ## Steps
 
