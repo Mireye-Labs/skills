@@ -7,12 +7,12 @@
     "name": "Mireye",
     "url": "https://www.mireye.com"
   },
-  "homepage": "https://docs.mireye.ai",
+  "homepage": "https://docs.mireye.com",
   "repository": "https://github.com/Mireye-Labs/skills",
   "license": "MIT",
   "privacyPolicyUrl": "https://www.mireye.com/privacy",
   "termsOfServiceUrl": "https://www.mireye.com/terms",
-  "documentationUrl": "https://docs.mireye.ai/mcp/installation",
+  "documentationUrl": "https://docs.mireye.com/mcp/installation",
   "keywords": [
     "parcel",
     "property owner",

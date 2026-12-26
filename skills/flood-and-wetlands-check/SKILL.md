@@ -16,7 +16,7 @@ Report flood zone and wetland facts for one US location, with sources.
 ## Connect
 
 - MCP server: `https://api.mireye.com/mcp`. The user signs in with a Mireye account in the browser. The server does not take API keys.
-- Tools are named `mireye_*`. If none are listed, ask the user to connect: https://docs.mireye.ai/mcp/installation
+- Tools are named `mireye_*`. If none are listed, ask the user to connect: https://docs.mireye.com/mcp/installation
 - No MCP: call the HTTP API at `https://api.mireye.com` with the key in the `X-API-Key` header. Read the key from the `MIREYE_API_TOKEN` environment variable. Never print it.
 - Fetch uses the account's monthly lookups. Enrich is charged to the signed-in account. Rates: https://www.mireye.com/pricing
 

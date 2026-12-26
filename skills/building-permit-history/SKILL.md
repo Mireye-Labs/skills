@@ -26,7 +26,7 @@ Read building permit records from public permit offices, and say how complete th
 ## Connect
 
 - MCP server: `https://api.mireye.com/mcp`. The user signs in with a Mireye account in the browser. The server does not take API keys.
-- The permit tools are `mireye_permits_search`, `mireye_permits_get`, `mireye_permits_stats` and `mireye_permits_parcels`. If they are not listed, ask the user to connect: https://docs.mireye.ai/mcp/installation
+- The permit tools are `mireye_permits_search`, `mireye_permits_get`, `mireye_permits_stats` and `mireye_permits_parcels`. If they are not listed, ask the user to connect: https://docs.mireye.com/mcp/installation
 - No MCP: call the HTTP API at `https://api.mireye.com` with the key in the `X-API-Key` header. Read the key from the `MIREYE_API_TOKEN` environment variable. Never print it.
 - Permit calls are charged to the signed-in account. Rates: https://www.mireye.com/pricing
 

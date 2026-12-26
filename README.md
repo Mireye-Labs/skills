@@ -56,7 +56,7 @@ https://api.mireye.com/mcp
 | Cursor | In `~/.cursor/mcp.json`, under `mcpServers`, add `"mireye-earth": {"url": "https://api.mireye.com/mcp"}` |
 | Claude, ChatGPT, Perplexity | Add a custom connector or MCP server with the URL above and choose OAuth |
 
-Full steps for each app: https://docs.mireye.ai/mcp/installation
+Full steps for each app: https://docs.mireye.com/mcp/installation
 
 ### No MCP: the HTTP API
 
@@ -91,8 +91,8 @@ Code that runs with nobody there to sign in uses the HTTP API.
 
 ## Links
 
-- Docs: https://docs.mireye.ai
-- MCP tools: https://docs.mireye.ai/mcp/tools
+- Docs: https://docs.mireye.com
+- MCP tools: https://docs.mireye.com/mcp/tools
 - Privacy: https://www.mireye.com/privacy
 - Terms: https://www.mireye.com/terms
 
